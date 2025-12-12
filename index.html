@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meta Ulagam – AI Filmmaking (Free Starter)</title>
+  <meta name="description" content="Meta Ulagam – Free AI Filmmaking Starter Course. 7 lessons. Build a 20–30s film. Join our Master E-Degree and apply to direct an AI web-series episode." />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Open Graph (useful when sharing the page) -->
+  <meta property="og:title" content="Meta Ulagam – Free AI Filmmaking Starter" />
+  <meta property="og:description" content="7 lessons • Build a 20–30s cinematic short • Certificate & Master E-Degree invites" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#060913; --card:rgba(255,255,255,0.03); --muted:rgba(255,255,255,0.65);
+      --accent1:#9D00FF; --accent2:#FF5E00; --gradient:linear-gradient(90deg,#9D00FF,#FF5E00);
+      --container:1100px; --radius:14px; --pill:40px; --text:#fff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:Inter,Segoe UI,system-ui,Arial,sans-serif;
+      background:
+        radial-gradient(circle at 10% 20%,rgba(157,0,255,0.06),transparent 12%),
+        linear-gradient(180deg,#060913 0%,#0a0d16 100%);
+      color:var(--text); line-height:1.5;
+    }
+    .container{max-width:var(--container);margin:0 auto;padding:28px}
+    header{text-align:center;padding:56px 0}
+    .eyebrow{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(157,0,255,0.12);color:#d7ccff;font-weight:700;font-size:0.85rem}
+    h1{font-family:'Montserrat',sans-serif;font-size:2.6rem;margin:14px 0;background:var(--gradient);-webkit-background-clip:text;color:transparent;font-weight:900}
+    .lead{max-width:880px;margin:10px auto;color:var(--muted);font-size:1.05rem}
+    .cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .btn{padding:11px 20px;border-radius:var(--pill);font-weight:700;text-decoration:none;display:inline-block}
+    .btn-primary{background:var(--gradient);color:#fff;box-shadow:0 8px 28px rgba(157,0,255,0.12)}
+    .btn-outline{border:1px solid rgba(255,255,255,0.12);color:#fff}
+    .small{text-transform:uppercase;font-size:0.78rem;color:rgba(255,255,255,0.6);margin-top:12px}
+
+    section{padding:48px 0}
+    .grid{display:grid;gap:20px}
+    .grid-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.04)}
+    .benefit-icon{font-size:26px;margin-bottom:10px}
+    .center{text-align:center}
+    .section-title{font-family:'Montserrat',sans-serif;font-size:1.6rem;margin-bottom:8px}
+
+    .module-list{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+    .module{display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:10px;background:rgba(255,255,255,0.02);border-left:4px solid transparent}
+    .module:hover{border-left-color:var(--accent2)}
+
+    .cert-wrap{display:grid;grid-template-columns:1fr 300px;gap:18px;align-items:center}
+    .cert-preview{height:200px;border-radius:10px;background:linear-gradient(145deg,#111424,#090c15);border:2px solid #d4af37;color:#d4af37;display:flex;align-items:center;justify-content:center;font-family:'Montserrat';font-weight:700}
+
+    .promo-card{background:linear-gradient(90deg,rgba(157,0,255,0.03),transparent);padding:18px;border-radius:12px;border:1px solid rgba(157,0,255,0.06);max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 420px;gap:22px;align-items:center}
+    .promo-left{padding:8px}
+    .promo-right{padding:8px;color:var(--muted);font-size:15px}
+    .promo-tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(157,0,255,0.08);color:#e8d7ff;font-weight:700;font-size:0.85rem;margin-bottom:12px}
+    .about-card{background:#0f1724;padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);margin-top:12px;color:var(--muted)}
+
+    .faq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+
+    /* SAMPLE CERTIFICATE STYLES (preview) */
+    .sample-cert-wrapper{
+      max-width:920px;margin:18px auto 0;padding:28px;background:#ffffff;border:6px solid #d4af37;border-radius:12px;color:#222;box-shadow:0 0 20px rgba(0,0,0,0.25);
+    }
+    .sample-cert-title{font-family:'Georgia',serif;font-size:26px;font-weight:bold;text-align:center;letter-spacing:1px}
+    .sample-cert-sub{font-size:13px;text-align:center;margin-top:6px;color:#555;letter-spacing:3px}
+    .sample-line{height:3px;width:200px;background:#d4af37;margin:18px auto}
+    .sample-name{font-size:26px;font-weight:800;text-align:center;margin:12px 0;color:#000}
+    .sample-body{text-align:center;color:#444;line-height:1.6;font-size:16px}
+
+    /* Thumbnail player styles (option 2) */
+    .video-thumb {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #000;
+      cursor: pointer;
+      display: block;
+      width: 100%;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+    .video-thumb img {
+      display: block;
+      width: 100%;
+      height: auto;
+      vertical-align: middle;
+    }
+    .video-play {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, rgba(157,0,255,0.95), rgba(255,94,0,0.95));
+      display:flex;align-items:center;justify-content:center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    .video-play:after {
+      content: "";
+      display: inline-block;
+      margin-left: 6px;
+      border-style: solid;
+      border-width: 14px 0 14px 22px;
+      border-color: transparent transparent transparent #fff;
+    }
+    .video-caption { margin-top: 10px; color: var(--muted); font-size: 0.95rem; }
+
+    footer{padding:28px 0;text-align:center;color:rgba(255,255,255,0.6);border-top:1px solid rgba(255,255,255,0.03);margin-top:20px}
+
+    @media(max-width:1024px){
+      .promo-card{grid-template-columns:1fr}
+    }
+    @media(max-width:820px){
+      h1{font-size:1.8rem}
+      .cert-wrap{grid-template-columns:1fr}
+      .btn{width:100%}
+      .sample-cert-wrapper{padding:18px}
+      .sample-cert-title{font-size:20px}
+      .sample-name{font-size:20px}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <header>
+      <div class="eyebrow">Free Starter — No Cost</div>
+
+      <h1>Learn AI Filmmaking — Start Free Today</h1>
+
+      <p class="lead">
+        7 short lessons, guided prompts, worksheets and a hands-on project. Build a 20–30s cinematic short and join our creative community.
+      </p>
+
+      <div class="cta-row" role="navigation" aria-label="Primary CTAs">
+        <!-- ENROLL FORM (Hero) -->
+        <a class="btn btn-primary"
+           href="https://docs.google.com/forms/d/e/1FAIpQLSfCSp9yf7i4_skhZ9tqV4_45Hp_sJvDeJiRq8INVvOrg4se_Q/viewform?usp=header"
+           id="join-free" target="_blank" rel="noopener noreferrer">
+          Fill Enroll Form — Join AI Filmmaking Course
+        </a>
+
+        <!-- Open classroom (Drive) visible after form submit; admin preview -->
+        <a class="btn btn-outline"
+           href="https://drive.google.com/drive/folders/1XdFeKppLjzO8-r9CNK8jka5o6x8mUbN5?usp=sharing"
+           target="_blank" rel="noopener noreferrer">
+          Open Classroom (Preview)
+        </a>
+      </div>
+
+      <div class="small center">No payment • Lifetime access • Priority invites for Master E-Degree applicants</div>
+    </header>
+
+    <!-- BENEFITS -->
+    <section aria-labelledby="benefits-title">
+      <div class="center">
+        <h2 id="benefits-title" class="section-title">Why creators love this</h2>
+        <p style="color:var(--muted)">Practical, fast, and focused on making finished work you can share.</p>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:18px">
+        <div class="card">
+          <div class="benefit-icon" aria-hidden="true">🎬</div>
+          <h3>Make Films, Not Tutorials</h3>
+          <p style="color:var(--muted)">Finish short, shareable films using only AI tools — no camera required.</p>
+        </div>
+
+        <div class="card">
+          <div class="benefit-icon" aria-hidden="true">⚡</div>
+          <h3>Fast Learning Loop</h3>
+          <p style="color:var(--muted)">Short lessons + worksheets + project-based tasks.</p>
+        </div>
+
+        <div class="card">
+          <div class="benefit-icon" aria-hidden="true">🤝</div>
+          <h3>Community & Growth</h3>
+          <p style="color:var(--muted)">Join a creator list for live events, promos and the Master Program invites.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section aria-labelledby="how-title">
+      <div class="center">
+        <h2 id="how-title" class="section-title">How it works — 3 steps</h2>
+        <p style="color:var(--muted)">Sign up, follow the lessons & submit your final film to get a certificate and priority consideration for the Master E-Degree program.</p>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:18px">
+        <div class="card center" role="article" aria-label="Step 1: Sign up">
+          <h3>1 • Sign up</h3>
+          <p style="color:var(--muted)">Fill the Enroll form — we’ll add you to the classroom and notify you about Master E-Degree invites.</p>
+        </div>
+        <div class="card center" role="article" aria-label="Step 2: Learn">
+          <h3>2 • Learn</h3>
+          <p style="color:var(--muted)">Follow 7 lessons with prompts and worksheets. Generate frames, motion clips and assemble a short film.</p>
+        </div>
+        <div class="card center" role="article" aria-label="Step 3: Submit">
+          <h3>3 • Submit & Apply</h3>
+          <p style="color:var(--muted)">Submit your final project. Top performers are invited to apply for the Master E-Degree & directing selection.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURRICULUM -->
+    <section id="modules" aria-labelledby="modules-title">
+      <div class="center">
+        <h2 id="modules-title" class="section-title">Course Curriculum</h2>
+        <p style="color:var(--muted)">7 lessons — each with a clear deliverable you can add to your portfolio.</p>
+      </div>
+
+      <div class="module-list" style="margin-top:18px">
+        <div class="module" role="listitem"><div><strong>01 • AI Scriptwriting</strong><br><small style="color:var(--muted)">Write a 6-shot micro-script</small></div><span>15m</span></div>
+        <div class="module" role="listitem"><div><strong>02 • Cinematic Images</strong><br><small style="color:var(--muted)">Create 5 cinematic frames</small></div><span>25m</span></div>
+        <div class="module" role="listitem"><div><strong>03 • Storyboarding</strong><br><small style="color:var(--muted)">Convert script to storyboard</small></div><span>20m</span></div>
+        <div class="module" role="listitem"><div><strong>04 • AI Video Tools (Runway / Pika)</strong><br><small style="color:var(--muted)">Create motion clips</small></div><span>30m</span></div>
+        <div class="module" role="listitem"><div><strong>05 • Scene Assembly</strong><br><small style="color:var(--muted)">Edit, sound and pacing</small></div><span>30m</span></div>
+        <div class="module" role="listitem"><div><strong>06 • Final Film</strong><br><small style="color:var(--muted)">Produce 20–30s short film</small></div><span>45m</span></div>
+        <div class="module" role="listitem"><div><strong>07 • Certification</strong><br><small style="color:var(--muted)">Submit & claim certificate</small></div><span>—</span></div>
+      </div>
+    </section>
+
+    <!-- SAMPLE CERTIFICATE PREVIEW -->
+    <section style="padding:40px 0;" aria-labelledby="sample-cert-title">
+      <div class="center">
+        <h2 id="sample-cert-title" class="section-title">Sample Certificate</h2>
+        <p style="color:var(--muted);max-width:760px;margin:10px auto 20px;">
+          This is a preview of the official Meta Ulagam certificate learners receive after completing the course and submitting their project.
+        </p>
+      </div>
+
+      <div class="sample-cert-wrapper" role="img" aria-label="Sample certificate preview">
+        <div class="sample-cert-title">META ULAGAM</div>
+        <div class="sample-cert-sub">AI FILMMAKING CERTIFICATE</div>
+        <div class="sample-line"></div>
+
+        <div class="sample-body">
+          <div style="margin-top:6px">This certificate is proudly presented to</div>
+
+          <div class="sample-name">Lore Sum</div>
+
+          <div style="margin-top:8px">
+            for successfully completing the <strong>AI Filmmaking Starter Certificate Program</strong>.<br><br>
+            The learner created a <strong>20–30 second cinematic short film</strong> using AI tools as part of the coursework.
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:28px;flex-wrap:wrap">
+          <div style="min-width:220px">
+            <div style="width:160px;height:1px;background:#000;margin-bottom:6px;"></div>
+            <div style="font-weight:800">Vinoth Kumar</div>
+            <div style="color:#555;font-size:13px">Founder, Meta Ulagam</div>
+          </div>
+
+          <div style="text-align:right;color:#555">
+            <div>Certificate ID: MU-AIFLM-000123</div>
+            <div>Completion Date: DD/MM/YYYY</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO / UPSALE (Thondiriyan + Alagi mention + program highlights) -->
+    <section aria-labelledby="promo-title">
+      <div class="center">
+        <h2 id="promo-title" class="section-title">Thondiriyan — First Tamil AI Feature Film (Sci-Fi Action | Adventure)</h2>
+        <p style="color:var(--muted);max-width:900px;margin:0 auto">Watch the public concept trailer for <strong>Thondiriyan</strong> and learn how Master E-Degree students can apply to direct an episode of the Thirukural web series and join the creative team for our flagship VR-hybrid film world.</p>
+      </div>
+
+      <div class="promo-card" style="margin-top:18px">
+        <!-- LEFT: Thumbnail + Play button (opens YouTube in new tab) -->
+        <div class="promo-left">
+          <a class="video-thumb" href="https://youtu.be/-Fty6MblWKU" target="_blank" rel="noopener noreferrer">
+            <img src="https://img.youtube.com/vi/-Fty6MblWKU/maxresdefault.jpg" alt="Thondiriyan trailer thumbnail — opens on YouTube">
+            <span class="video-play" aria-hidden="true"></span>
+          </a>
+          <div class="video-caption">Click thumbnail to watch Thondiriyan trailer on YouTube (opens in a new tab).</div>
+
+          <div style="margin-top:12px;">
+            <div class="promo-tag">Direct an Episode</div>
+            <ul style="color:var(--muted);line-height:1.7;margin-top:8px">
+              <li>Apply to direct one episode of the <strong>Thirukural Web Series</strong> — AI-powered episodes with a cinematic, sci-fi look.</li>
+              <li>Be eligible to join the creative member team for our flagship VR-hybrid world (character: Alagi — The Rise of Chola).</li>
+              <li>Get production mentorship, credits and portfolio support.</li>
+              <li>Weekly feedback sessions and portfolio review by creative leads.</li>
+            </ul>
+
+            <p style="margin-top:12px;color:var(--muted)"><strong>To apply for the Master E-Degree and priority directing selection — fill the Enroll form above.</strong></p>
+          </div>
+        </div>
+
+        <!-- RIGHT: About Project + CTA -->
+        <div class="promo-right">
+          <div style="font-weight:700;margin-bottom:10px;color:#fff">About Thondiriyan & the VR-hybrid world</div>
+
+          <div class="about-card">
+            <p style="margin:0 0 8px;color:var(--muted)"><strong>Thondiriyan</strong> is a Tamil AI feature film in development — a dark, cinematic sci-fi adventure built with generative tools and creative mentorship.</p>
+
+            <p style="margin:0 0 8px;color:var(--muted)">
+              Alongside Thondiriyan we are building a protected flagship VR-hybrid world centered on the character <strong>Alagi</strong> — publicly described as:
+              <strong>"Alagi: The Rise of Chola — a VR-hybrid Dravidian epic"</strong>. (Core IP details remain private.)
+            </p>
+
+            <p style="margin:0 0 8px;color:var(--muted)">
+              Master E-Degree students may be selected for concept art, worldbuilding prompts, and directing roles in the companion <strong>Thirukural Web Series</strong>.
+            </p>
+
+            <p style="margin-top:12px;color:var(--muted)">
+              Seats for production mentorship and directing selection are limited. Priority invites go to students who complete the free course and submit strong portfolio work.
+            </p>
+
+            <div style="margin-top:14px">
+              <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScWHagRL5HH2KUY4RCq3dd7EmCuHJWvemlJp4DbROAa5NuFgg/viewform" target="_blank" rel="noopener noreferrer">
+                Fill Enroll Form — Apply to Master E-Degree & Direct an Episode
+              </a>
+            </div>
+
+            <div style="margin-top:10px;font-size:13px;color:var(--muted)">
+              Note: Enrollment is the application step; final directing slots are merit-based and decided by creative leads.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATE SECTION -->
+    <section aria-labelledby="cert-submit-title">
+      <div class="center">
+        <h2 id="cert-submit-title" class="section-title">Submit Your Final Project</h2>
+        <p style="color:var(--muted);max-width:760px;margin:10px auto 20px;">
+          Finished your short film? Submit your final project using the official submission form below. We'll review and send your certificate within 3–7 days.
+        </p>
+      </div>
+
+      <div class="center" style="margin-top:18px">
+        <div>
+          <p style="margin-top:12px">
+            <!-- CERTIFICATE SUBMISSION FORM LINK -->
+            <a class="btn btn-primary"
+               href="https://docs.google.com/forms/d/e/1FAIpQLScJNz2-Dqvg9tF8LPUIlE3EzjUKrq2J3d2ZU-AAVa7QEvuDZw/viewform"
+               target="_blank" rel="noopener noreferrer">
+              Submit Project & Claim Certificate →
+            </a>
+          </p>
+
+          <p style="margin-top:12px;color:var(--muted)">Classroom folder (materials & templates):</p>
+          <p>
+            <a class="btn btn-outline"
+               href="https://drive.google.com/drive/folders/1XdFeKppLjzO8-r9CNK8jka5o6x8mUbN5?usp=sharing"
+               target="_blank" rel="noopener noreferrer">
+              Open Classroom Folder
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section aria-labelledby="faq-title">
+      <div class="center">
+        <h2 id="faq-title" class="section-title">Frequently asked questions</h2>
+      </div>
+
+      <div class="faq-grid" style="margin-top:16px">
+        <div class="card">
+          <h4>Is this really free?</h4>
+          <p style="color:var(--muted)">Yes — the starter course is free. We collect contact details for course access and updates.</p>
+        </div>
+
+        <div class="card">
+          <h4>Do I need a camera or PC?</h4>
+          <p style="color:var(--muted)">No. Most tools are cloud-based — a smartphone/browser works for learning and viewing.</p>
+        </div>
+
+        <div class="card">
+          <h4>Will I get support?</h4>
+          <p style="color:var(--muted)">Yes — join our community updates and live Q&A when scheduled.</p>
+        </div>
+
+        <div class="card">
+          <h4>How long to get certificate?</h4>
+          <p style="color:var(--muted)">We verify submissions within 3–7 working days after you submit the project form.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>
+        <strong style="font-family:'Montserrat',sans-serif">Meta Ulagam</strong>
+        <p style="margin-top:10px;color:var(--muted)">© Meta Ulagam — All rights reserved</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- NOTES:
+     1) Enroll Form (Hero & CTAs): https://docs.google.com/forms/d/e/1FAIpQLScWHagRL5HH2KUY4RCq3dd7EmCuHJWvemlJp4DbROAa5NuFgg/viewform
+     2) Certificate Submission Form: https://docs.google.com/forms/d/e/1FAIpQLScJNz2-Dqvg9tF8LPUIlE3EzjUKrq2J3d2ZU-AAVa7QEvuDZw/viewform
+     3) Drive Classroom: https://drive.google.com/drive/folders/1XdFeKppLjzO8-r9CNK8jka5o6x8mUbN5?usp=sharing
+     4) Thondiriyan trailer (YouTube): https://youtu.be/-Fty6MblWKU
+     5) Replace the support email above with your real support address before publishing.
+     6) To publish: upload this file to Netlify / Vercel / GitHub Pages or your preferred host.
+  -->
+
+</body>
+</html>
